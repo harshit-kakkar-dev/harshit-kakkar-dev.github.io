@@ -389,31 +389,45 @@ a{
     text-decoration: none;
 }
 
+
 /* EXPERIENCE & VOLUNTEERING */
 
 .experienceMain {
     margin: 50px;
     margin-left: 70px;
+    max-width: 1300px;
+}
+
+.experienceMain .experienceTitle {
+    color: white;
+    font-size: 50px;
+    font-family: "Bitcount Ink";
+    font-weight: 400;
+    margin-bottom: 25px;
 }
 
 .experienceCard {
-    margin: 20px 10px;
     padding: 25px;
+    margin: 10px;
     max-width: 850px;
     border-radius: 10px;
     color: #C5C3D8;
     background-color: #111020;
     border: 1px solid #38304F;
+    font-family: "Rubik";
+    line-height: 1.7;
+    box-sizing: border-box;
 }
 
 .experienceCard:hover {
+    color: white;
     border-color: #9B7CFF;
 }
 
 .experienceHead {
     font-size: 27px;
     color: #9B7CFF;
-    margin: 10px;
+    margin-bottom: 12px;
 }
 
 .experienceSubhead {
@@ -421,22 +435,15 @@ a{
     font-weight: bold;
 }
 
-.experienceOrganisation {
-    color: #C5C3D8;
-}
-
 .experienceDate {
     display: inline-block;
-    padding: 8px 14px;
+    padding: 6px 14px;
+    margin: 10px 0;
     border-radius: 18px;
     background-color: rgba(155, 124, 255, 0.2);
 }
 
-.experienceDescription {
-    line-height: 1.6;
-}
-
+.experienceDescription,
 .experienceFocus {
-    color: #9B7CFF;
-    line-height: 1.6;
+    margin-top: 10px;
 }
